@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    padding:0;
+    color:rgb(246, 212, 171);
+    min-height: 100vh;
+    text-align: center;
+    font-family: Georgia, serif;
+    background: radial-gradient(
+    ellipse at bottom,
+    #18243D,
+    #080E20
+    );
+}
+header h1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(218, 211, 127);
+    letter-spacing: 0.15em;
+}
+#sky{
+    margin: 20px auto;
+    background: #080E20;
+    border: 1px solid #354461;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 90%;
+    max-width: 1000px;
+    height: 450px;
+}
+#sky-container{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+.star{
+    position:absolute;
+    color:rgb(218, 211, 127);
+    font-size: 25px;
+    text-shadow: 0px 0px 10px rgb(218, 211, 127);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+
+}
+.star:hover{
+    transform: scale(1.4);
+}
+.controls{
+    gap:15px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+input{
+    color: white;
+    border: 1px solid rgb(218, 211, 127);
+    background: #18243D;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 15px;
+
+}
+button{
+    color: #18243D;
+    background: rgb(218, 211, 127);
+    border: 1px solid #DAD37F;
+    padding: 12px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+button:hover{
+    transform: scale(1.1);
+}
+#message-panel{
+    background: #18243D;
+    padding: 10px;
+    border-radius: 5px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid #8394C3;
+    width: 300px;
+    max-width: 80%;
+    z-index: 10;
+    overflow-wrap: anywhere;
+
+}
