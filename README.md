@@ -31,4 +31,7 @@ All submitted messages are publicly visible yyess.
 
 ## Glimpse
 
+<img width="713" height="738" alt="2026-12-27_2-18-28 PM" src="https://github.com/user-attachments/assets/57a74795-269a-480b-a3d6-54434160991c" />
+
+
 This was built for Day 7 of Hack Club Advent 2026, taking inspiration from the official Decorate My Tree guide, with AI assistance for debugging and firebase implementation guidance.
