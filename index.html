@@ -14,14 +14,22 @@
         </header>
         <main>
             <section id="sky">
-                <div id="sky-container"></div>
+                <div id="sky-container">
+                    <div id="sky-container">
+                        <canvas id="connections"></canvas>
+                    </div>
+                </div>
             </section>    
                 <div class="controls">
                 <input type="text" id="name" placeholder="Your name">
                 <input type="text" id="message-input" placeholder ="Type your msg here...">
                 <button type="submit" id="add-star">Add your star</button>
             </div>
-            <section id="message-panel" hidden></section>
+            <section id="message-panel" hidden>
+                <h2 id="star-name"></h2>
+                <p id="star-message"></p>
+                <button type = "button" id="close-panel">Close</button>
+            </section>
             
         </main>
         <script type="module" src="script.js"></script>
