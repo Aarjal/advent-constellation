@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>constellation_msg</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>LET'S CONNECT MORE DOTS.</h1>
+            <h3>What's your message?</h3>
+            <p id="star-count">Messages: 0</p>
+        </header>
+        <main>
+            <section id="sky">
+                <div id="sky-container"></div>
+            </section>    
+                <div class="controls">
+                <input type="text" id="name" placeholder="Your name">
+                <input type="text" id="message-input" placeholder ="Type your msg here...">
+                <button type="submit" id="add-star">Add</button>
+            </div>
+            <section id="message-panel" hidden></section>
+            
+        </main>
+        <script type="module" src="script.js"></script>
+
+
+    </body>
+</html>
